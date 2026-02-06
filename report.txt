@@ -1,0 +1,44 @@
+Data Analysis Report.........Shape: (395, 33)Columns: ['school', 'sex', 'age', 'address', 'famsize', 'Pstatus', 'Medu', 'Fedu', 'Mjob', 'Fjob', 'reason', 'guardian', 'traveltime', 'studytime', 'failures', 'schoolsup', 'famsup', 'paid', 'activities', 'nursery', 'higher', 'internet', 'romantic', 'famrel', 'freetime', 'goout', 'Dalc', 'Walc', 'health', 'absences', 'G1', 'G2', 'G3']Missing values: school        0
+sex           0
+age           0
+address       0
+famsize       0
+Pstatus       0
+Medu          0
+Fedu          0
+Mjob          0
+Fjob          0
+reason        0
+guardian      0
+traveltime    0
+studytime     0
+failures      0
+schoolsup     0
+famsup        0
+paid          0
+activities    0
+nursery       0
+higher        0
+internet      0
+romantic      0
+famrel        0
+freetime      0
+goout         0
+Dalc          0
+Walc          0
+health        0
+absences      0
+G1            0
+G2            0
+G3            0
+dtype: int64Summary Statistics:               age        Medu        Fedu  ...          G1          G2          G3
+count  395.000000  395.000000  395.000000  ...  395.000000  395.000000  395.000000
+mean    16.696203    2.749367    2.521519  ...   10.908861   10.713924   10.415190
+std      1.276043    1.094735    1.088201  ...    3.319195    3.761505    4.581443
+min     15.000000    0.000000    0.000000  ...    3.000000    0.000000    0.000000
+25%     16.000000    2.000000    2.000000  ...    8.000000    9.000000    8.000000
+50%     17.000000    3.000000    2.000000  ...   11.000000   11.000000   11.000000
+75%     18.000000    4.000000    3.000000  ...   13.000000   13.000000   14.000000
+max     22.000000    4.000000    4.000000  ...   19.000000   19.000000   20.000000
+
+[8 rows x 16 columns]
